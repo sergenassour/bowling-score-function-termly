@@ -28,7 +28,7 @@ bun test --coverage
 ## **What was done**
 - Chose to use bun instead of node.js:
     - more modern
-    - it helps replace a bunch of dev dependencies:
+    - it helps replace a bunch of dev dependencies
     - faster execution
     - built-in typescript support
     - simple test runner
