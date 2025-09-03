@@ -12,7 +12,7 @@ function printUsage(out: NodeJS.WritableStream) {
   out.write(
     [
       "",
-      "Welcome to Bowling Score CLI 🎳",
+      "Welcome to Bowling Score CLI",
       "Enter your frames as JSON: '[[5,3],[10],[4,6]]'",
       ""
     ].join("\n")
