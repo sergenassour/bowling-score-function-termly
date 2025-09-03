@@ -26,7 +26,7 @@ bun test --coverage
 ---
 
 ## **What was done**
-- Chose to use bun instead of node.js:
+- Used Bun:
     - more modern
     - it helps replace a bunch of dev dependencies
     - faster execution
